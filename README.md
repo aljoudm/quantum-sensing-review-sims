@@ -1,6 +1,6 @@
 # Quantum Sensing Review: Simulations
 
-Python and MATLAB simulations that produce the figures for an IEEE review paper on quantum sensing.
+Python and MATLAB simulations that produce the figures for a review paper on quantum sensing.
 
 **Requirements:** Python 3, numpy, matplotlib (Simulations 1 and 2). Base MATLAB, R2025a or newer, for Simulations 3 and 4, the combined figure and the earlier MATLAB versions of Simulations 1 and 2.
 
